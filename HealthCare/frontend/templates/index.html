@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HealthCare - Assistente</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">
+      <div class="logo">HealthCare</div>
+      <div class="brand-sub">Gestão inteligente</div>
+    </div>
+    <nav class="nav top-nav">
+      <ul>
+        <li><a href="#" data-route="dashboard" class="active">Início</a></li>
+        <li><a href="#" data-route="calendar">Calendário</a></li>
+        <li><a href="#" data-route="patients">Pacientes</a></li>
+        <li><a href="#" data-route="heartrates">Batimentos</a></li>
+        <li><a href="#" data-route="medications">Medicações e tarefas</a></li>
+        <li><a href="#" data-route="settings">Configurações</a></li>
+      </ul>
+    </nav>
+    <div class="top-right">
+      <div class="greet" id="greeting">Bem-vindo</div>
+      <button id="btn-download-report" class="small">Exportar CSVs</button>
+      <button id="btn-sos" class="small danger">SOS Emergência</button>
+    </div>
+  </div>
+
+  <div class="app">
+    <main class="main">
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <button id="chat-toggle" class="chat-toggle" aria-label="Abrir chat">
+    💬
+  </button>
+  <div id="chat-widget" class="chat-widget hidden">
+    <div class="chat-header">
+      <div>
+        <strong>Assistente HealthCare</strong>
+        <div class="chat-sub">Enfermagem e medicina</div>
+      </div>
+      <button class="ghost-btn" id="chat-close">Fechar</button>
+    </div>
+    <div id="chat-messages" class="chat-messages"></div>
+    <form id="chat-form" class="chat-input">
+      <input type="text" id="chat-text" placeholder="Digite sua dúvida clínica..." autocomplete="off" required />
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+  <div id="sos-overlay" class="sos-overlay hidden">
+    <div class="sos-modal">
+      <div class="sos-header">
+        <h3>Alerta SOS</h3>
+        <button class="ghost-btn" id="sos-close">Fechar</button>
+      </div>
+      <div class="sos-body">
+        <label>Paciente
+          <select id="sos-patient"></select>
+        </label>
+        <label>O que ocasionou o SOS?
+          <textarea id="sos-notes" rows="3" placeholder="Descreva rapidamente o ocorrido"></textarea>
+        </label>
+        <div class="sos-left">
+          <input type="checkbox" id="sos-left" />
+          <span>Paciente está sendo levado da casa de repouso</span>
+        </div>
+      </div>
+      <div class="sos-actions">
+        <button id="sos-whatsapp">Enviar por WhatsApp</button>
+      </div>
+      <div class="sos-status" id="sos-status"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

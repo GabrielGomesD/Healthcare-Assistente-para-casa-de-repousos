@@ -1,0 +1,31 @@
+id,name,age,room,notes,phone,race,diseases,created_at
+1,Ana Ferraz,71,101,Preferencia por dieta leve,11 92824-1409,branca,Depressao,2025-11-12 10:00:00
+2,Beatriz Cardoso,82,102,Revisar medicacao,11 95506-5012,parda,Insuficiencia Cardiaca,2025-11-12 10:00:00
+3,Carla Goncalves,73,103,Historico cardiaco,11 94657-3286,parda,Parkinson,2025-11-12 10:00:00
+4,Daniel Almeida,72,104,Monitorar pressao,11 92679-9935,preta,Alzheimer,2025-11-12 10:00:00
+5,Eduardo Esteves,67,105,Revisar medicacao,11 92424-7912,indigena,Parkinson,2025-11-12 10:00:00
+6,Fernanda Dias,85,106,Sem alergias,11 91520-1488,amarela,Insuficiencia Cardiaca,2025-11-12 10:00:00
+7,Gustavo Cardoso,73,107,Revisar medicacao,11 92535-4582,parda,Doenca Renal,2025-11-12 10:00:00
+8,Helena Iglesias,73,108,Historico cardiaco,11 94811-9279,amarela,Depressao,2025-11-12 10:00:00
+9,Igor Goncalves,76,109,Revisar medicacao,11 91434-4257,parda,Doenca Renal,2025-11-12 10:00:00
+10,Juliana Henrique,67,110,Monitorar pressao,11 99928-7873,branca,Arritmia,2025-11-12 10:00:00
+11,Karen Cardoso,90,111,Sem alergias,11 94611-8359,indigena,Diabetes,2025-11-12 10:00:00
+12,Lucas Goncalves,77,112,Historico cardiaco,11 95557-1106,amarela,Doenca Renal,2025-11-12 10:00:00
+13,Mariana Esteves,82,113,Monitorar pressao,11 93615-7924,branca,Doenca Renal,2025-11-12 10:00:00
+14,Nicolas Esteves,89,114,Preferencia por dieta leve,11 96574-5552,branca,Artrose,2025-11-12 10:00:00
+15,Olivia Goncalves,70,115,Sem alergias,11 93547-4527,branca,Artrose,2025-11-12 10:00:00
+16,Paulo Iglesias,89,116,Revisar medicacao,11 96514-2674,indigena,Diabetes,2025-11-12 10:00:00
+17,Queila Esteves,91,117,Historico cardiaco,11 92519-7224,indigena,Asma,2025-11-12 10:00:00
+18,Rafael Cardoso,76,118,Revisar medicacao,11 92584-6881,indigena,Doenca Renal,2025-11-12 10:00:00
+19,Sofia Almeida,84,119,Preferencia por dieta leve,11 96635-5333,amarela,Hipertensao,2025-11-12 10:00:00
+20,Tiago Barbosa,76,120,Preferencia por dieta leve,11 91711-8527,parda,Hipertensao,2025-11-12 10:00:00
+21,Ursula Dias,83,121,Monitorar pressao,11 99785-3045,branca,Insuficiencia Cardiaca,2025-11-12 10:00:00
+22,Vitor Barbosa,89,122,Historico cardiaco,11 97201-2291,parda,Arritmia,2025-11-12 10:00:00
+23,Wesley Henrique,82,123,Revisar medicacao,11 95803-6925,preta,Doenca Renal,2025-11-12 10:00:00
+24,Xavier Junqueira,78,124,Revisar medicacao,11 94150-2139,indigena,Asma,2025-11-12 10:00:00
+25,Yasmin Esteves,77,125,Preferencia por dieta leve,11 91750-4733,amarela,Doenca Renal,2025-11-12 10:00:00
+26,Zeca Henrique,68,126,Revisar medicacao,11 95741-2307,parda,Diabetes,2025-11-12 10:00:00
+27,Bruna Ferraz,65,127,Historico cardiaco,11 94814-2654,indigena,Asma,2025-11-12 10:00:00
+28,Caio Junqueira,72,128,Monitorar pressao,11 97227-5554,branca,Hipertensao,2025-11-12 10:00:00
+29,Lara Dias,67,129,Monitorar pressao,11 98428-6977,preta,Diabetes,2025-11-12 10:00:00
+30,Miguel Iglesias,72,130,Preferencia por dieta leve,11 93664-7065,amarela,Asma,2025-11-12 10:00:00

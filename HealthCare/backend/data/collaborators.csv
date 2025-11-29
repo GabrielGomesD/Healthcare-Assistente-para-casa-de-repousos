@@ -1,0 +1,7 @@
+id,name,age,cpf,email,phone,emergency,birth,address,notes
+1,Ana Martins,29,000.111.222-00,ana.martins@exemplo.com,11993000001,11984000001,,"Rua A, 100",Observacao padrao
+2,Bruno Pereira,32,000.111.222-01,bruno.pereira@exemplo.com,11993000002,11984000002,,"Rua B, 200",Observacao padrao
+3,Carla Rocha,27,000.111.222-02,carla.rocha@exemplo.com,11993000003,11984000003,,"Rua C, 300",Observacao padrao
+4,Diego Santos,30,000.111.222-03,diego.santos@exemplo.com,11993000004,11984000004,,"Rua D, 400",Observacao padrao
+5,Elaine Souza,35,000.111.222-04,elaine.souza@exemplo.com,11993000005,11984000005,,"Rua E, 500",Observacao padrao
+6,Igor,25,55555555555,,,,,,

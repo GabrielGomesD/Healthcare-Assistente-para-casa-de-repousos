@@ -1,0 +1,4 @@
+id,name,dosage,form,notes,created_at
+1,Anlodipino,5mg,Comprimido,Controle pressao,2025-11-12 09:00:00
+2,Metformina,850mg,Comprimido,Controle glicemia,2025-11-12 09:05:00
+3,Losartana,50mg,Comprimido,Hipertensao,2025-11-12 09:10:00

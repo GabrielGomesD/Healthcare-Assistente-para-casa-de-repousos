@@ -1,0 +1,4 @@
+{
+  "openai_api_key": "INSIRA A API DO OPEN AI AQUI",
+  "general_report_prompt": "Você é um assistente que escreve um relatório executivo sobre um lar de idosos.\n\nUse estes dados:\n- Pacientes: {patients_count} registros. Exemplos: {patients_sample}\n- Medicações: {medications_count} registros. Exemplos: {medications_sample}\n- Calendário (doses agendadas): {calendar_count} registros. Exemplos: {calendar_sample}\n- Batimentos: {heartrates_count} registros. Exemplos: {heartrates_sample}\n\nEntregas:\n1) Parágrafo curto com estado geral e principais achados.\n2) Seção \"Métricas chave\" com totais (pacientes, medicações, doses, batimentos) e BPM médio.\n3) Seção \"Observações e Recomendações\" com 3 bullets diretos.\n4) Tabela chamada \"Contagens brutas\".\n\nFormato final: Markdown em português claro."
+}
